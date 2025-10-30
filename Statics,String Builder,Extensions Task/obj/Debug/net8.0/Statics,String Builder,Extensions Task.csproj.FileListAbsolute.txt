@@ -1,0 +1,14 @@
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\bin\Debug\net8.0\Statics,String Builder,Extensions Task.exe
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\bin\Debug\net8.0\Statics,String Builder,Extensions Task.deps.json
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\bin\Debug\net8.0\Statics,String Builder,Extensions Task.runtimeconfig.json
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\bin\Debug\net8.0\Statics,String Builder,Extensions Task.dll
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\bin\Debug\net8.0\Statics,String Builder,Extensions Task.pdb
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\obj\Debug\net8.0\Statics,String Builder,Extensions Task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\obj\Debug\net8.0\Statics,String Builder,Extensions Task.AssemblyInfoInputs.cache
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\obj\Debug\net8.0\Statics,String Builder,Extensions Task.AssemblyInfo.cs
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\obj\Debug\net8.0\Statics,String Builder,Extensions Task.csproj.CoreCompileInputs.cache
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\obj\Debug\net8.0\Statics,String Builder,Extensions Task.dll
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\obj\Debug\net8.0\refint\Statics,String Builder,Extensions Task.dll
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\obj\Debug\net8.0\Statics,String Builder,Extensions Task.pdb
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\obj\Debug\net8.0\Statics,String Builder,Extensions Task.genruntimeconfig.cache
+C:\Users\acern\source\repos\Statics,String Builder,Extensions Task\Statics,String Builder,Extensions Task\obj\Debug\net8.0\ref\Statics,String Builder,Extensions Task.dll
